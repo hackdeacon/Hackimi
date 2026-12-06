@@ -1,12 +1,12 @@
 const PROFILE = {
   avatar: "https://api.valking.gg/images/cards/cf31a35e-4b30-b99a-86e9-4a90c532108e.webp",
   name: "黑衣执事",
-  tag: "82068",
+  tag: "6250",
   bio: "无畏契约 · 国服",
-  playTime: "1200 h",
+  playTime: "1300 h",
   peakRank: {
-    name: "黄金 III",
-    image: "https://rz.hackstory.cn/valorant/Gold_3_Rank.webp"
+    name: "铂金 I",
+    image: "https://static.wikia.nocookie.net/valorant/images/9/96/Platinum_1_Rank.png"
   },
   agents: [
     { name: "暮蝶", role: "控场", image: "https://c-valorant-api.op.gg/Assets/Characters/1DBF2EDD-4729-0984-3115-DAA5EED44993_full.png?image=q_auto:good,f_webp" },
